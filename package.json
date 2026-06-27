@@ -3,9 +3,11 @@
   "description": "KeystoneJS monorepo for all the @keystone-6 packages",
   "author": "Thinkmill Labs Pty Ltd",
   "private": true,
-  "version": null,
   "license": "MIT",
-  "repository": "https://github.com/keystonejs/keystone",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keystonejs/keystone.git"
+  },
   "homepage": "https://github.com/keystonejs/keystone",
   "packageManager": "pnpm@11.5.2",
   "scripts": {
@@ -64,5 +66,16 @@
       "keepDynamicImportAsDynamicImportInCommonJS": true,
       "importsConditions": true
     }
+  },
+  "version": "1.0.0",
+  "main": "babel.config.js",
+  "directories": {
+    "doc": "docs",
+    "example": "examples"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/keystonejs/keystone/issues"
   }
 }

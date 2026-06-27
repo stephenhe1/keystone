@@ -14,3 +14,5 @@ __generated__
 *.vscode
 
 .pnpm-store
+test-results/
+playwright-report/

@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "keystonejs-session",
+      "value": "Fe26.2**4e84c72ff93c42217928b938eb25f818a7087e6163c8db31f50d4c1dbd3d5b5c*hLFZUpwMoSe-bkWMp58gAA*rom8DX04xiwHqbMj1Zi7-Do-hO-oHCCZ6nGIGfKRm5YI4aA5hNx7XKIE3jhLsYSw*1782567584511*8e6681068b76bb8823ffbb12b017f92a151d098f5223213af33bda267ddd9914*z93lWNGa_cb5r9BKcyipCu7uVwPxHYNS_I0JW4hHlv0",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1782567584.511858,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
